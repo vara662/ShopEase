@@ -1,1 +1,1 @@
-# ShopEase
+# SHOPEASE
